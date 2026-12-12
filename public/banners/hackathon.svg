@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" fill="none">
+  <rect width="1200" height="480" fill="#1B2838"/>
+  <rect x="40" y="40" width="1120" height="400" rx="8" stroke="#E7E8E5" stroke-opacity="0.2" stroke-width="1.5"/>
+  <polygon points="980,118 1090,182 1090,302 980,366 870,302 870,182" stroke="#4F807A" stroke-width="2" fill="none"/>
+  <polygon points="980,162 1052,204 1052,280 980,322 908,280 908,204" stroke="#F8F7F3" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+  <rect x="92" y="128" width="64" height="4" fill="#4F807A"/>
+  <text x="92" y="185" fill="#F8F7F3" font-family="sans-serif" font-size="36" font-weight="600">Civic Build Hackathon</text>
+  <text x="92" y="228" fill="#E7E8E5" font-family="sans-serif" font-size="20">24-hour sprint for practical campus and civic software</text>
+  <text x="92" y="346" fill="#4F807A" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="2">BUILD · VERIFY · SHIP</text>
+</svg>
